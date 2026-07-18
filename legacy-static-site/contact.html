@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Bright Future School for admissions, visits, and general inquiries.">
+    <title>Contact | Bright Future School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    <nav class="navbar" id="navbar" aria-label="Primary navigation">
+        <div class="nav-container">
+            <a class="logo" href="index.html" aria-label="Bright Future School home">
+                <span class="logo-mark">🎓</span>
+                <span class="logo-text">Bright Future School</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="acdamy.html" class="nav-link">Academics</a></li>
+                <li><a href="admisson.html" class="nav-link">Admissions</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <div class="page-header-badge">We’re here to help</div>
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">We’re here to help you with admissions, campus visits, and any questions about school life.</p>
+                <div class="page-header-highlights">
+                    <span class="page-header-highlight">Campus visits</span>
+                    <span class="page-header-highlight">Quick response</span>
+                    <span class="page-header-highlight">Friendly team</span>
+                </div>
+            </div>
+            <div class="page-header-visual">
+                <img src="images/school-contact.svg" alt="School support team welcoming families">
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section class="section-block">
+            <div class="container">
+                <div class="features-grid">
+                    <article class="info-card reveal"><h3>Visit Us</h3><p>123 Education Street, Knowledge Park, City - 110001</p></article>
+                    <article class="info-card reveal"><h3>Call Us</h3><p>Main: +91 98765 43210<br>Admissions: +91 98765 43211</p></article>
+                    <article class="info-card reveal"><h3>Email</h3><p>info@brightfuture.edu<br>admissions@brightfuture.edu</p></article>
+                    <article class="info-card reveal"><h3>Office Hours</h3><p>Mon-Fri: 8:00 AM - 4:00 PM<br>Sat: 9:00 AM - 1:00 PM</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container">
+                <div class="form-grid">
+                    <div class="form-card reveal">
+                        <div class="eyebrow">Send a Message</div>
+                        <h2 class="section-title">We’d love to hear from you</h2>
+                        <form id="contactForm">
+                            <div class="form-group"><label for="name">Full Name</label><input id="name" name="name" type="text" required></div>
+                            <div class="form-row"><div class="form-group"><label for="contactEmail">Email</label><input id="contactEmail" name="email" type="email" required></div><div class="form-group"><label for="contactPhone">Phone</label><input id="contactPhone" name="phone" type="tel" required></div></div>
+                            <div class="form-group"><label for="subject">Subject</label><select id="subject" name="subject"><option value="">Select a subject</option><option>Admissions Inquiry</option><option>Academic Programs</option><option>Facilities</option><option>Fees</option><option>Other</option></select></div>
+                            <div class="form-group"><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="5" required></textarea></div>
+                            <button class="btn btn-primary" type="submit">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="map-card reveal">
+                        <div class="eyebrow">Find Us</div>
+                        <iframe title="School location map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.2873034788894!2d77.37715631508047!3d28.627981982421694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a43173357b%3A0x37ffce30c87cc03f!2sNoida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1635789012345!5m2!1sen!2sin" width="100%" height="320" style="border:0; border-radius: 14px;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <ul class="info-list" style="margin-top: 1rem;">
+                            <li>🚇 Nearest metro: Knowledge Park</li>
+                            <li>🚌 Bus routes 101, 205, 310 nearby</li>
+                            <li>🚗 Parking available on campus</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="eyebrow">FAQ</div>
+                    <h2 class="section-title">Common questions answered</h2>
+                </div>
+                <div class="faq-list">
+                    <article class="faq-item reveal"><button class="faq-question" type="button">What are the school timings?<span>+</span></button><div class="faq-answer"><p>School runs daily from 8:00 AM to 2:30 PM, with extended care until 5:00 PM.</p></div></article>
+                    <article class="faq-item reveal"><button class="faq-question" type="button">Do you provide transport?<span>+</span></button><div class="faq-answer"><p>Yes, GPS-enabled bus routes cover the major areas of the city.</p></div></article>
+                    <article class="faq-item reveal"><button class="faq-question" type="button">Can I schedule a visit?<span>+</span></button><div class="faq-answer"><p>Absolutely, call our admissions office or submit the form above for a campus visit.</p></div></article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">Bright Future School</h3>
+                    <p class="footer-text">A caring school community committed to excellence and student success.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="acdamy.html">Academics</a></li>
+                        <li><a href="admisson.html">Admissions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Facilities</h4>
+                    <ul class="footer-links">
+                        <li><a href="acdamy.html">Library</a></li>
+                        <li><a href="acdamy.html">Science Lab</a></li>
+                        <li><a href="acdamy.html">Sports</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>📍 123 Education Street, City</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ info@brightfuture.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 Bright Future School. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
